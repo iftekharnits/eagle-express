@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071d49">
+  <title>Eagle Express | Track Your Shipment</title>
+  <meta name="description" content="Track your Eagle Express shipment with confidence. Your Parcel, Our Priority.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="Eagle Express home">
+        <img src="assets/eagle-express-logo.jpg" alt="Eagle Express — Your Parcel, Our Priority">
+      </a>
+      <nav><a href="#track">Track Shipment</a><a href="#services">Our Services</a><a href="#contact">Contact</a></nav>
+      <a class="nav-call" href="https://wa.me/8801765174408" target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <div class="eyebrow"><span></span> INTERNATIONAL COURIER & DELIVERY</div>
+        <h1>Your Parcel.<br><em>Our Priority.</em></h1>
+        <p>Send with confidence. Follow your shipment journey with Eagle Express.</p>
+        <a class="button button-light" href="#track">Track a Shipment <b>→</b></a>
+        <div class="hero-points"><span>✓ Safe & Secure</span><span>✓ Trusted Service</span><span>✓ Worldwide Shipping</span></div>
+      </div>
+    </section>
+
+    <section class="track-section" id="track">
+      <div class="container track-wrap">
+        <div class="track-intro">
+          <div class="eyebrow dark"><span></span> SHIPMENT TRACKING</div>
+          <h2>Where is your<br><em>parcel now?</em></h2>
+          <p>Enter the tracking number provided by Eagle Express to view the latest shipment information.</p>
+          <div class="track-note"><span class="note-icon">i</span> Tracking updates appear when the shipment record is added or updated by Eagle Express, or synced through an enabled carrier connection.</div>
+        </div>
+        <div class="track-card">
+          <div class="card-top"><div class="tracking-icon">⌕</div><div><h3>Track your shipment</h3><p>Enter your Eagle Express tracking number</p></div></div>
+          <form id="track-form">
+            <label for="tracking-input">TRACKING NUMBER</label>
+            <div class="input-row"><input id="tracking-input" autocomplete="off" placeholder="e.g. EE123456789" required><button class="button button-red" type="submit">Track Now <span>→</span></button></div>
+            <div id="track-message" class="message" aria-live="polite"></div>
+          </form>
+          <div id="tracking-result" class="result hidden"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow dark"><span></span> WHY EAGLE EXPRESS</div><h2>Moving parcels.<br><em>Building trust.</em></h2></div>
+        <div class="service-grid">
+          <article class="service"><div class="service-symbol">➜</div><h3>Fast Delivery</h3><p>Shipment handling focused on reliable delivery and clear communication.</p></article>
+          <article class="service"><div class="service-symbol">◇</div><h3>Safe & Secure</h3><p>Shipment updates help you follow important steps along the journey.</p></article>
+          <article class="service"><div class="service-symbol">◎</div><h3>Trusted Partner</h3><p>Our team is ready to help with your parcel and delivery questions.</p></article>
+          <article class="service"><div class="service-symbol">⌖</div><h3>Worldwide Shipping</h3><p>Contact us to discuss available destinations and shipping options.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="contact-band" id="contact"><div class="container contact-inner"><div><div class="eyebrow"><span></span> NEED HELP?</div><h2>We're here to help<br>your parcel reach its destination.</h2></div><a class="button button-light" href="https://wa.me/8801765174408" target="_blank" rel="noopener">Chat on WhatsApp <b>→</b></a></div></section>
+  </main>
+  <footer><div class="container footer-inner"><div><strong>EAGLE EXPRESS</strong><p>Your Parcel, Our Priority.</p></div><div class="footer-contact">WhatsApp: <a href="https://wa.me/8801765174408">+880 1765-174408</a></div><div class="copyright">© <span id="year"></span> Eagle Express. All rights reserved.</div></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script><script src="app.js"></script>
+</body>
+</html>
